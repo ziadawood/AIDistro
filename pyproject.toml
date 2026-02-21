@@ -1,0 +1,25 @@
+[project]
+name = "aidistro"
+version = "0.1.0"
+description = "Enterprise-ready AI Package Manager with Cognitive Architecture"
+authors = [
+    {name = "Antigravity Agent", email = "agent@google.com"}
+]
+dependencies = [
+    "pydantic>=2.0.0",
+    "boto3>=1.28.0",
+    "typer[all]>=0.9.0",
+    "rich>=13.5.0",
+    "GitPython>=3.1.32",
+    "httpx>=0.24.1",
+    "python-dotenv>=1.0.0",
+    "openai>=1.0.0",
+]
+requires-python = ">=3.10"
+
+[project.scripts]
+aidistro = "cli:app"
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
